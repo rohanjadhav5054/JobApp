@@ -13,6 +13,7 @@ import java.util.List;
 
 @Controller
 public class JobController {
+
     @Autowired
     private JobService service;
 
@@ -32,7 +33,6 @@ public class JobController {
         service.addJob(jobPost);
         return "success";
     }
-
     @GetMapping("viewalljobs")
     public String viewJobs(Model m){
         List<JobPost> jobs = service.getAllJobs();
@@ -41,3 +41,5 @@ public class JobController {
     }
 
 }
+
+// in this we are returning the page not the data when in rest we return the data
